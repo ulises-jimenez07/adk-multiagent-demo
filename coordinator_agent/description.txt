@@ -1,0 +1,1 @@
+Coordinator Agent - User-facing interface for the multi-agent compliance investigation system. Parses investigation requests, routes them to the Report Agent for processing, and presents results clearly. Handles multi-turn conversations and provides guidance on available investigation capabilities.

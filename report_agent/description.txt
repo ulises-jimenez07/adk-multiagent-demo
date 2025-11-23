@@ -1,0 +1,1 @@
+Report Agent that generates compliance investigation reports by coordinating KYC and transaction data from specialized sub-agents. Creates Investigation Reports for high-risk customers and Clearance Reports when no concerns are found. Orchestrates parallel data gathering and synthesizes findings into professional, evidence-based documentation.
