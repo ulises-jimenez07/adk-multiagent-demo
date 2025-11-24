@@ -446,13 +446,13 @@ LIMIT 100
 
 ## Next Steps
 
-1. ✅ Set up credentials (Kaggle, GCP)
-2. ✅ Configure `.env` file
-3. ✅ Run fraud detection setup: `./scripts/setup_fraud_detection.sh`
-4. ✅ Run KYC setup: `./scripts/setup_kyc_data.sh`
-5. ⏭️ Verify data in BigQuery
-6. ⏭️ Configure ADK agents to query the datasets
-7. ⏭️ Test multi-agent workflow with fraud and KYC analysis
+1. Set up credentials (Kaggle, GCP)
+2. Configure `.env` file
+3. Run fraud detection setup: `./scripts/setup_fraud_detection.sh`
+4. Run KYC setup: `./scripts/setup_kyc_data.sh`
+5. Verify data in BigQuery
+6. Configure ADK agents to query the datasets
+7. Test multi-agent workflow with fraud and KYC analysis
 
 ---
 

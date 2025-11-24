@@ -6,24 +6,25 @@ A multi-agent system built with Google Agent Development Kit (ADK) for complianc
 
 This project shows how to build a coordinated multi-agent system where each agent has a specific role:
 
-```
-User
-  |
-  v
-Coordinator Agent (user interface)
-  |
-  v
-Report Agent (orchestration + report generation)
-  |
-  v
-+------------------+
-|  Parallel Agent  |
-|  +------------+  |
-|  | KYC Agent  |  |  --> BigQuery (customer profiles)
-|  +------------+  |
-|  | SQL Agent  |  |  --> BigQuery (transactions)
-|  +------------+  |
-+------------------+
+```mermaid
+flowchart TD
+    User([User])
+    Coordinator[Coordinator Agent<br/>user interface]
+    Report[Report Agent<br/>orchestration + report generation]
+
+    subgraph Parallel[Parallel Agent]
+        KYC[KYC Agent]
+        SQL[SQL Agent]
+    end
+
+    BQ1[(BigQuery<br/>customer profiles)]
+    BQ2[(BigQuery<br/>transactions)]
+
+    User --> Coordinator
+    Coordinator --> Report
+    Report --> Parallel
+    KYC --> BQ1
+    SQL --> BQ2
 ```
 
 ## Agents
